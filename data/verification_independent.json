@@ -1,0 +1,48 @@
+{
+ "rows_total": 99450,
+ "total_net_amount": 30870268.15,
+ "positive_median": 163.76,
+ "positive_mean": 334.85,
+ "positive_p90": 815.0,
+ "max": 13860.0,
+ "min": -5910.0,
+ "negative_rows": 4220,
+ "negative_total": -1015140.79,
+ "zero_rows": 8,
+ "null_amount_rows": 0,
+ "date_min": "2015-07-01",
+ "date_max": "2026-06-30",
+ "distinct_departments": 60,
+ "distinct_merchants": 23921,
+ "top_department_by_dollars": [
+  "Police",
+  5185412.040000056
+ ],
+ "top_department_rows": [
+  [
+   "Police",
+   17322
+  ]
+ ],
+ "top_merchant_rows": [
+  [
+   "SOUTHWEST AIRLINES",
+   6282
+  ]
+ ],
+ "fiscal_year_rows": {
+  "2016": 9643,
+  "2017": 9015,
+  "2018": 8050,
+  "2019": 8082,
+  "2020": 6579,
+  "2021": 4601,
+  "2022": 7066,
+  "2023": 9672,
+  "2024": 11317,
+  "2025": 12709,
+  "2026": 12716
+ },
+ "fy_mismatch_rows": 63,
+ "fy_both_rows": 99450
+}

@@ -1,0 +1,169 @@
+rows=99450
+
+## Fiscal_Year_Ending null=0 unique=11
+2026: 12716
+2025: 12709
+2024: 11317
+2023: 9672
+2016: 9643
+2017: 9015
+2019: 8082
+2018: 8050
+2022: 7066
+2020: 6579
+2021: 4601
+
+## Department___Agency null=0 unique=60
+'Police': 17322
+'Sheriff': 7604
+'Water Services': 6788
+'Parks and Recreation': 6640
+'Health': 5533
+'Library': 4390
+'Metro Action Commission': 3992
+'State Trial Courts': 3658
+'Social Services': 3094
+'Finance': 2472
+'Emergency Communications Center': 2438
+'Information Technology Services': 2289
+'District Attorney': 2122
+'Office of Family Safety': 2111
+'Planning': 2091
+'Nashville Fairgrounds': 1759
+'General Sessions Court': 1747
+'Tennessee State Fair': 1740
+'Nashville Department of Transportation': 1594
+'Fire Department': 1388
+'Human Resources': 1293
+'Arts Commission': 1217
+'Farmers Market': 1192
+'Office of Emergency Management': 1118
+'Juvenile Court Judge': 1097
+'Public Defender': 1066
+"Mayor's Office": 969
+'Office of Homeless Services': 877
+'Public Works': 815
+'Criminal Court Clerk': 750
+'NDOT': 683
+'Community Review Board': 653
+'Nashville Career Advancement Center': 594
+'Assessor of Property': 519
+'Waste Services': 485
+'Internal Audit': 451
+'Community Education': 442
+'Trustee': 442
+'General Services': 441
+'Metro Council Staff': 361
+'Human Relations Commission': 361
+'Community Oversight Board': 290
+'Beer Permit Board': 289
+'Legal': 281
+'Historical Commission': 237
+'Codes': 220
+'JIS': 211
+'ITS': 198
+'Justice Integration Systems': 178
+'Justice Integration Services': 164
+'Election Commission': 151
+'Davidson County Clerk': 128
+'Register of Deeds': 109
+'Metro Sports Authority': 104
+'Municipal Auditorium': 103
+'Juvenile Court Clerk': 61
+'Metro Clerk': 49
+'Clerk and Master': 39
+'Soil and Water Conservation': 37
+'Criminal Justice Planning': 3
+
+## Merchant_Name null=0 unique=23921
+Merchant_Name full counter is in stats.json merchant list; top 30:
+'SOUTHWEST AIRLINES': 6282
+'THE HOME DEPOT #0732': 1135
+'MARRIOTT': 1097
+'AMERICAN AIRLINES': 794
+'AMAZON MKTPLACE PMTS': 780
+'HILTON': 751
+'THE HOME DEPOT #0778': 728
+'DELTA': 722
+'KROGER #502': 632
+'SHERATON': 562
+'HOVER': 524
+'IBT IIS FINGERPRINT CO': 438
+'HYATT HOTELS': 429
+'ENTERPRISE RENT-A-CAR': 385
+'SUPER 8 MOTELS': 377
+'UNITED AIRLINES': 365
+'SAMSCLUB.COM': 360
+'AMAZON.COM': 352
+'MISTER CAR WASH #84QPS': 352
+'HOLIDAY INNS': 346
+'SAMS CLUB #8294': 344
+'THE HOME DEPOT #0733': 330
+'APCO INTERNATIONAL INC': 327
+'SAMSCLUB #8294': 313
+'MNAA PARKING 2023': 303
+'LOWES #00413': 287
+'DOUBLETREE': 284
+'SOUTHWEST': 278
+'HAMPTON INN HOTELS': 257
+'EMPIRE INDUSTRIES': 256
+
+## Transaction_Amount null=0 zero=8 negative=4220 negative_sum=-1015140.79 positive=95222 min=-5910.0 max=13860.0
+Negative amounts are treated as refunds/credits as recorded: reported separately, included in net totals as recorded, and never silently dropped. Zero and null amounts are mapped to 'unknown' for typical-size statistics: medians/means in build_stats use positive amounts only where labeled, and net totals use all rows as recorded.
+
+## Filter sample: positive-amount filter (Transaction_Amount > 0)
+Matched (positive) sample rows:
+   OBJECTID  Fiscal_Year_Ending      Department___Agency    Merchant_Name  Transaction_Date  Transaction_Amount
+0         1                2018     Parks and Recreation  RED CROSS STORE     1511308800000              130.04
+1         2                2018                   Health   WAL-MART #5058     1511308800000              143.02
+2         3                2018  Office of Family Safety      DOLLAR TREE     1511308800000               20.00
+Excluded (negative/zero/null) sample rows:
+     OBJECTID  Fiscal_Year_Ending   Department___Agency           Merchant_Name  Transaction_Date  Transaction_Amount
+36         37                2020       Arts Commission  AMAZON.COM AMZN.COM/BI     1567728000000              -34.70
+99        100                2020  Assessor of Property    DRI WWW.SHAREIT.INFO     1564617600000               -1.85
+115       116                2020  Assessor of Property  L2G PICKWICK LANDINGSP     1569542400000              -94.50
+Matched=95222 excluded=4228; excluded share=4.25% of rows. Excluded rows are refunds/credits, zero, or null amounts, not missing transactions.
+
+## Unit agreement: every share is transactions / transactions (rows / rows) or dollars / dollars (Transaction_Amount sums over the same row population). No rate mixes units. Asserted in build_stats.py.
+Fiscal_Year_Ending: recorded=99450 null=0 null_share_pct=0.00; determined + null shares sum to 100% by construction (denominator = 99450).
+Department___Agency: recorded=99450 null=0 null_share_pct=0.00; determined + null shares sum to 100% by construction (denominator = 99450).
+Merchant_Name: recorded=99450 null=0 null_share_pct=0.00; determined + null shares sum to 100% by construction (denominator = 99450).
+
+Transaction_Date min=2015-07-01 00:00:00 max=2026-06-30 00:00:00 null=0
+Fiscal-year consistency: rows with both Transaction_Date and Fiscal_Year_Ending recorded=99450; implied FY (year ending June 30) != Fiscal_Year_Ending on 63 rows (0.06%).
+Mismatch sample:
+       OBJECTID  Fiscal_Year_Ending Department___Agency           Merchant_Name Transaction_Date  Transaction_Amount  implied_fy
+62919     85554                2024      Internal Audit  ASSOCIATION OF LOCAL G       2023-06-30              585.00        2023
+63277     85912                2024      Mayor's Office  JIMMY JOHNS - 1801 - E       2023-06-30               51.21        2023
+63278     85913                2024      Mayor's Office           FW PUBLISHING       2023-06-30              120.00        2023
+64192     86827                2024     Fire Department         SAMS CLUB #8294       2023-06-30              382.08        2023
+64193     86828                2024     Fire Department   HERMITAGE TIRE CENTER       2023-06-30              404.84        2023
+Fiscal_Year_Ending values by Transaction_Date calendar year (for readers who do not assume the June 30 convention):
+Fiscal_Year_Ending  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+Transaction_Date                                                                    
+2015                4763     0     0     0     0     0     0     0     0     0     0
+2016                4880  4742     0     0     0     0     0     0     0     0     0
+2017                   0  4273  3958     0     0     0     0     0     0     0     0
+2018                   0     0  4092  3912     0     0     0     0     0     0     0
+2019                   0     0     0  4170  3815     0     0     0     0     0     0
+2020                   0     0     0     0  2764  2129     0     0     0     0     0
+2021                   0     0     0     0     0  2472  3230     0     0     0     0
+2022                   0     0     0     0     0     0  3836  4501     0     0     0
+2023                   0     0     0     0     0     0     0  5171  5226     0     0
+2024                   0     0     0     0     0     0     0     0  6091  5944     0
+2025                   0     0     0     0     0     0     0     0     0  6765  6128
+2026                   0     0     0     0     0     0     0     0     0     0  6588
+
+## Internal control: median positive amount by fiscal year
+Fiscal_Year_Ending
+2016    100.000
+2017    107.180
+2018    136.000
+2019    134.910
+2020    149.000
+2021    117.975
+2022    174.480
+2023    200.000
+2024    219.120
+2025    195.000
+2026    237.545

@@ -1,0 +1,1072 @@
+{
+ "dataset": "Metro_Credit_Card_Transactions_view, Metropolitan Government of Nashville and Davidson County, ArcGIS FeatureServer layer 0, services2.arcgis.com/HdTo6HJqh92wn4D8",
+ "snapshot_date": "2026-12-26",
+ "rows_total": 99450,
+ "date_range_transaction_date": [
+  "2015-07-01",
+  "2026-06-30"
+ ],
+ "span_days_derived": 4017,
+ "total_net_amount": 30870268.15,
+ "total_positive_amount": 31885408.94,
+ "negative_rows": 4220,
+ "negative_total": -1015140.79,
+ "zero_rows": 8,
+ "null_amount_rows": 0,
+ "overall_positive_median_derived": 163.76,
+ "overall_positive_mean_derived": 334.85,
+ "overall_positive_p90_derived": 815.0,
+ "overall_max": 13860.0,
+ "overall_min": -5910.0,
+ "distinct_departments": 60,
+ "distinct_merchants_as_recorded": 23921,
+ "department_null_rows": 0,
+ "merchant_null_rows": 0,
+ "fiscal_year": [
+  {
+   "fiscal_year_ending": 2016,
+   "rows": 9643,
+   "share_pct_derived": 9.7,
+   "total_amount": 2289203.74,
+   "median_positive_amount_derived": 100.0,
+   "mean_positive_amount_derived": 251.83
+  },
+  {
+   "fiscal_year_ending": 2017,
+   "rows": 9015,
+   "share_pct_derived": 9.06,
+   "total_amount": 2117267.36,
+   "median_positive_amount_derived": 107.18,
+   "mean_positive_amount_derived": 252.82
+  },
+  {
+   "fiscal_year_ending": 2018,
+   "rows": 8050,
+   "share_pct_derived": 8.09,
+   "total_amount": 2068969.86,
+   "median_positive_amount_derived": 136.0,
+   "mean_positive_amount_derived": 275.28
+  },
+  {
+   "fiscal_year_ending": 2019,
+   "rows": 8082,
+   "share_pct_derived": 8.13,
+   "total_amount": 1980482.49,
+   "median_positive_amount_derived": 134.91,
+   "mean_positive_amount_derived": 263.39
+  },
+  {
+   "fiscal_year_ending": 2020,
+   "rows": 6579,
+   "share_pct_derived": 6.62,
+   "total_amount": 1788781.66,
+   "median_positive_amount_derived": 149.0,
+   "mean_positive_amount_derived": 297.73
+  },
+  {
+   "fiscal_year_ending": 2021,
+   "rows": 4601,
+   "share_pct_derived": 4.63,
+   "total_amount": 1208811.34,
+   "median_positive_amount_derived": 117.97,
+   "mean_positive_amount_derived": 287.94
+  },
+  {
+   "fiscal_year_ending": 2022,
+   "rows": 7066,
+   "share_pct_derived": 7.11,
+   "total_amount": 2215433.1,
+   "median_positive_amount_derived": 174.48,
+   "mean_positive_amount_derived": 339.15
+  },
+  {
+   "fiscal_year_ending": 2023,
+   "rows": 9672,
+   "share_pct_derived": 9.73,
+   "total_amount": 3444721.84,
+   "median_positive_amount_derived": 200.0,
+   "mean_positive_amount_derived": 384.78
+  },
+  {
+   "fiscal_year_ending": 2024,
+   "rows": 11317,
+   "share_pct_derived": 11.38,
+   "total_amount": 4067753.24,
+   "median_positive_amount_derived": 219.12,
+   "mean_positive_amount_derived": 391.55
+  },
+  {
+   "fiscal_year_ending": 2025,
+   "rows": 12709,
+   "share_pct_derived": 12.78,
+   "total_amount": 4371612.93,
+   "median_positive_amount_derived": 195.0,
+   "mean_positive_amount_derived": 372.51
+  },
+  {
+   "fiscal_year_ending": 2026,
+   "rows": 12716,
+   "share_pct_derived": 12.79,
+   "total_amount": 5317230.59,
+   "median_positive_amount_derived": 237.55,
+   "mean_positive_amount_derived": 447.38
+  }
+ ],
+ "fiscal_year_null_rows": 0,
+ "fiscal_year_consistency": {
+  "convention": "Metro fiscal year ends June 30; implied FY = calendar year + 1 for Jul-Dec, calendar year for Jan-Jun",
+  "rows_with_both_fields": 99450,
+  "mismatch_rows": 63,
+  "mismatch_pct_derived": 0.06
+ },
+ "department_top": [
+  {
+   "group": "Police",
+   "rows": 17322,
+   "share_pct_derived": 17.42,
+   "total_amount": 5185412.04,
+   "share_of_net_total_pct_derived": 16.8,
+   "median_amount_derived": 144.0,
+   "negative_rows": 426,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Sheriff",
+   "rows": 7604,
+   "share_pct_derived": 7.65,
+   "total_amount": 2614932.84,
+   "share_of_net_total_pct_derived": 8.47,
+   "median_amount_derived": 177.25,
+   "negative_rows": 370,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Water Services",
+   "rows": 6788,
+   "share_pct_derived": 6.83,
+   "total_amount": 2274891.56,
+   "share_of_net_total_pct_derived": 7.37,
+   "median_amount_derived": 219.49,
+   "negative_rows": 242,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Parks and Recreation",
+   "rows": 6640,
+   "share_pct_derived": 6.68,
+   "total_amount": 2098518.36,
+   "share_of_net_total_pct_derived": 6.8,
+   "median_amount_derived": 180.99,
+   "negative_rows": 243,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Health",
+   "rows": 5533,
+   "share_pct_derived": 5.56,
+   "total_amount": 1685081.23,
+   "share_of_net_total_pct_derived": 5.46,
+   "median_amount_derived": 175.0,
+   "negative_rows": 275,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Social Services",
+   "rows": 3094,
+   "share_pct_derived": 3.11,
+   "total_amount": 1447537.37,
+   "share_of_net_total_pct_derived": 4.69,
+   "median_amount_derived": 365.0,
+   "negative_rows": 239,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Metro Action Commission",
+   "rows": 3992,
+   "share_pct_derived": 4.01,
+   "total_amount": 1291966.34,
+   "share_of_net_total_pct_derived": 4.19,
+   "median_amount_derived": 216.0,
+   "negative_rows": 391,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Emergency Communications Center",
+   "rows": 2438,
+   "share_pct_derived": 2.45,
+   "total_amount": 1220182.23,
+   "share_of_net_total_pct_derived": 3.95,
+   "median_amount_derived": 355.01,
+   "negative_rows": 132,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Finance",
+   "rows": 2472,
+   "share_pct_derived": 2.49,
+   "total_amount": 959105.5,
+   "share_of_net_total_pct_derived": 3.11,
+   "median_amount_derived": 210.0,
+   "negative_rows": 114,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Office of Family Safety",
+   "rows": 2111,
+   "share_pct_derived": 2.12,
+   "total_amount": 655893.25,
+   "share_of_net_total_pct_derived": 2.12,
+   "median_amount_derived": 164.57,
+   "negative_rows": 111,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Nashville Department of Transportation",
+   "rows": 1594,
+   "share_pct_derived": 1.6,
+   "total_amount": 652237.7,
+   "share_of_net_total_pct_derived": 2.11,
+   "median_amount_derived": 245.92,
+   "negative_rows": 59,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Library",
+   "rows": 4390,
+   "share_pct_derived": 4.41,
+   "total_amount": 644972.2,
+   "share_of_net_total_pct_derived": 2.09,
+   "median_amount_derived": 60.46,
+   "negative_rows": 130,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Nashville Fairgrounds",
+   "rows": 1759,
+   "share_pct_derived": 1.77,
+   "total_amount": 643726.23,
+   "share_of_net_total_pct_derived": 2.09,
+   "median_amount_derived": 175.06,
+   "negative_rows": 57,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Office of Emergency Management",
+   "rows": 1118,
+   "share_pct_derived": 1.12,
+   "total_amount": 631459.71,
+   "share_of_net_total_pct_derived": 2.05,
+   "median_amount_derived": 298.0,
+   "negative_rows": 43,
+   "small_group_under_30": false
+  },
+  {
+   "group": "State Trial Courts",
+   "rows": 3658,
+   "share_pct_derived": 3.68,
+   "total_amount": 612396.23,
+   "share_of_net_total_pct_derived": 1.98,
+   "median_amount_derived": 125.99,
+   "negative_rows": 149,
+   "small_group_under_30": false
+  }
+ ],
+ "department_all_count": 60,
+ "merchant_top": [
+  {
+   "group": "SOUTHWEST AIRLINES",
+   "rows": 6282,
+   "share_pct_derived": 6.32,
+   "total_amount": 2261266.61,
+   "share_of_net_total_pct_derived": 7.33,
+   "median_amount_derived": 363.84,
+   "negative_rows": 210,
+   "small_group_under_30": false
+  },
+  {
+   "group": "MARRIOTT",
+   "rows": 1097,
+   "share_pct_derived": 1.1,
+   "total_amount": 638888.43,
+   "share_of_net_total_pct_derived": 2.07,
+   "median_amount_derived": 604.19,
+   "negative_rows": 111,
+   "small_group_under_30": false
+  },
+  {
+   "group": "HILTON",
+   "rows": 751,
+   "share_pct_derived": 0.76,
+   "total_amount": 335587.1,
+   "share_of_net_total_pct_derived": 1.09,
+   "median_amount_derived": 412.0,
+   "negative_rows": 99,
+   "small_group_under_30": false
+  },
+  {
+   "group": "DELTA",
+   "rows": 722,
+   "share_pct_derived": 0.73,
+   "total_amount": 277437.67,
+   "share_of_net_total_pct_derived": 0.9,
+   "median_amount_derived": 424.4,
+   "negative_rows": 45,
+   "small_group_under_30": false
+  },
+  {
+   "group": "HYATT HOTELS",
+   "rows": 429,
+   "share_pct_derived": 0.43,
+   "total_amount": 275631.14,
+   "share_of_net_total_pct_derived": 0.89,
+   "median_amount_derived": 698.14,
+   "negative_rows": 35,
+   "small_group_under_30": false
+  },
+  {
+   "group": "AMERICAN AIRLINES",
+   "rows": 794,
+   "share_pct_derived": 0.8,
+   "total_amount": 272779.07,
+   "share_of_net_total_pct_derived": 0.88,
+   "median_amount_derived": 354.15,
+   "negative_rows": 37,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SHERATON",
+   "rows": 562,
+   "share_pct_derived": 0.57,
+   "total_amount": 269208.72,
+   "share_of_net_total_pct_derived": 0.87,
+   "median_amount_derived": 530.12,
+   "negative_rows": 58,
+   "small_group_under_30": false
+  },
+  {
+   "group": "APCO INTERNATIONAL INC",
+   "rows": 327,
+   "share_pct_derived": 0.33,
+   "total_amount": 234092.25,
+   "share_of_net_total_pct_derived": 0.76,
+   "median_amount_derived": 495.0,
+   "negative_rows": 13,
+   "small_group_under_30": false
+  },
+  {
+   "group": "WAL-MART #0695",
+   "rows": 186,
+   "share_pct_derived": 0.19,
+   "total_amount": 202960.01,
+   "share_of_net_total_pct_derived": 0.66,
+   "median_amount_derived": 860.59,
+   "negative_rows": 1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "EMPIRE INDUSTRIES",
+   "rows": 256,
+   "share_pct_derived": 0.26,
+   "total_amount": 196061.5,
+   "share_of_net_total_pct_derived": 0.64,
+   "median_amount_derived": 900.0,
+   "negative_rows": 2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SUPER 8 MOTELS",
+   "rows": 377,
+   "share_pct_derived": 0.38,
+   "total_amount": 182373.47,
+   "share_of_net_total_pct_derived": 0.59,
+   "median_amount_derived": 541.8,
+   "negative_rows": 48,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SOUTHWEST",
+   "rows": 278,
+   "share_pct_derived": 0.28,
+   "total_amount": 156554.11,
+   "share_of_net_total_pct_derived": 0.51,
+   "median_amount_derived": 527.29,
+   "negative_rows": 10,
+   "small_group_under_30": false
+  },
+  {
+   "group": "THE HOME DEPOT #0732",
+   "rows": 1135,
+   "share_pct_derived": 1.14,
+   "total_amount": 155687.82,
+   "share_of_net_total_pct_derived": 0.5,
+   "median_amount_derived": 60.34,
+   "negative_rows": 34,
+   "small_group_under_30": false
+  },
+  {
+   "group": "WESTIN",
+   "rows": 250,
+   "share_pct_derived": 0.25,
+   "total_amount": 150448.84,
+   "share_of_net_total_pct_derived": 0.49,
+   "median_amount_derived": 706.31,
+   "negative_rows": 28,
+   "small_group_under_30": false
+  },
+  {
+   "group": "WAL-MART #695",
+   "rows": 157,
+   "share_pct_derived": 0.16,
+   "total_amount": 148307.01,
+   "share_of_net_total_pct_derived": 0.48,
+   "median_amount_derived": 795.43,
+   "negative_rows": 0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "HOLIDAY INNS",
+   "rows": 346,
+   "share_pct_derived": 0.35,
+   "total_amount": 145835.33,
+   "share_of_net_total_pct_derived": 0.47,
+   "median_amount_derived": 338.28,
+   "negative_rows": 31,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SOCIETYFORHUMANRESOURC",
+   "rows": 188,
+   "share_pct_derived": 0.19,
+   "total_amount": 145395.48,
+   "share_of_net_total_pct_derived": 0.47,
+   "median_amount_derived": 299.0,
+   "negative_rows": 4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "NADCP",
+   "rows": 139,
+   "share_pct_derived": 0.14,
+   "total_amount": 141466.0,
+   "share_of_net_total_pct_derived": 0.46,
+   "median_amount_derived": 895.0,
+   "negative_rows": 11,
+   "small_group_under_30": false
+  },
+  {
+   "group": "EXTENDED STAY",
+   "rows": 215,
+   "share_pct_derived": 0.22,
+   "total_amount": 138336.69,
+   "share_of_net_total_pct_derived": 0.45,
+   "median_amount_derived": 668.43,
+   "negative_rows": 28,
+   "small_group_under_30": false
+  },
+  {
+   "group": "ENTERPRISE RENT-A-CAR",
+   "rows": 385,
+   "share_pct_derived": 0.39,
+   "total_amount": 125587.74,
+   "share_of_net_total_pct_derived": 0.41,
+   "median_amount_derived": 293.58,
+   "negative_rows": 45,
+   "small_group_under_30": false
+  }
+ ],
+ "merchant_all_count": 23921,
+ "top5_department_share_of_net_pct_derived": 44.9,
+ "top10_merchant_share_of_net_pct_derived": 16.09,
+ "amount_bands_positive": [
+  {
+   "band": "$0-$25",
+   "rows": 14627,
+   "share_of_positive_rows_pct_derived": 15.36,
+   "total_amount": 209962.02
+  },
+  {
+   "band": "$25-$50",
+   "rows": 11342,
+   "share_of_positive_rows_pct_derived": 11.91,
+   "total_amount": 421225.27
+  },
+  {
+   "band": "$50-$100",
+   "rows": 11754,
+   "share_of_positive_rows_pct_derived": 12.34,
+   "total_amount": 872817.68
+  },
+  {
+   "band": "$100-$250",
+   "rows": 20247,
+   "share_of_positive_rows_pct_derived": 21.26,
+   "total_amount": 3427387.36
+  },
+  {
+   "band": "$250-$500",
+   "rows": 17346,
+   "share_of_positive_rows_pct_derived": 18.22,
+   "total_amount": 6321904.11
+  },
+  {
+   "band": "$500-$1,000",
+   "rows": 13904,
+   "share_of_positive_rows_pct_derived": 14.6,
+   "total_amount": 9834895.27
+  },
+  {
+   "band": "$1,000-$5,000",
+   "rows": 5982,
+   "share_of_positive_rows_pct_derived": 6.28,
+   "total_amount": 10643901.44
+  },
+  {
+   "band": "over $5,000",
+   "rows": 20,
+   "share_of_positive_rows_pct_derived": 0.02,
+   "total_amount": 153315.79
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2015-07",
+   "rows": 759
+  },
+  {
+   "month": "2015-08",
+   "rows": 874
+  },
+  {
+   "month": "2015-09",
+   "rows": 825
+  },
+  {
+   "month": "2015-10",
+   "rows": 929
+  },
+  {
+   "month": "2015-11",
+   "rows": 776
+  },
+  {
+   "month": "2015-12",
+   "rows": 600
+  },
+  {
+   "month": "2016-01",
+   "rows": 644
+  },
+  {
+   "month": "2016-02",
+   "rows": 860
+  },
+  {
+   "month": "2016-03",
+   "rows": 745
+  },
+  {
+   "month": "2016-04",
+   "rows": 772
+  },
+  {
+   "month": "2016-05",
+   "rows": 875
+  },
+  {
+   "month": "2016-06",
+   "rows": 984
+  },
+  {
+   "month": "2016-07",
+   "rows": 908
+  },
+  {
+   "month": "2016-08",
+   "rows": 878
+  },
+  {
+   "month": "2016-09",
+   "rows": 786
+  },
+  {
+   "month": "2016-10",
+   "rows": 862
+  },
+  {
+   "month": "2016-11",
+   "rows": 657
+  },
+  {
+   "month": "2016-12",
+   "rows": 651
+  },
+  {
+   "month": "2017-01",
+   "rows": 655
+  },
+  {
+   "month": "2017-02",
+   "rows": 702
+  },
+  {
+   "month": "2017-03",
+   "rows": 817
+  },
+  {
+   "month": "2017-04",
+   "rows": 645
+  },
+  {
+   "month": "2017-05",
+   "rows": 744
+  },
+  {
+   "month": "2017-06",
+   "rows": 710
+  },
+  {
+   "month": "2017-07",
+   "rows": 723
+  },
+  {
+   "month": "2017-08",
+   "rows": 750
+  },
+  {
+   "month": "2017-09",
+   "rows": 732
+  },
+  {
+   "month": "2017-10",
+   "rows": 670
+  },
+  {
+   "month": "2017-11",
+   "rows": 600
+  },
+  {
+   "month": "2017-12",
+   "rows": 483
+  },
+  {
+   "month": "2018-01",
+   "rows": 655
+  },
+  {
+   "month": "2018-02",
+   "rows": 611
+  },
+  {
+   "month": "2018-03",
+   "rows": 713
+  },
+  {
+   "month": "2018-04",
+   "rows": 654
+  },
+  {
+   "month": "2018-05",
+   "rows": 685
+  },
+  {
+   "month": "2018-06",
+   "rows": 774
+  },
+  {
+   "month": "2018-07",
+   "rows": 707
+  },
+  {
+   "month": "2018-08",
+   "rows": 732
+  },
+  {
+   "month": "2018-09",
+   "rows": 732
+  },
+  {
+   "month": "2018-10",
+   "rows": 747
+  },
+  {
+   "month": "2018-11",
+   "rows": 503
+  },
+  {
+   "month": "2018-12",
+   "rows": 491
+  },
+  {
+   "month": "2019-01",
+   "rows": 663
+  },
+  {
+   "month": "2019-02",
+   "rows": 728
+  },
+  {
+   "month": "2019-03",
+   "rows": 672
+  },
+  {
+   "month": "2019-04",
+   "rows": 719
+  },
+  {
+   "month": "2019-05",
+   "rows": 684
+  },
+  {
+   "month": "2019-06",
+   "rows": 704
+  },
+  {
+   "month": "2019-07",
+   "rows": 747
+  },
+  {
+   "month": "2019-08",
+   "rows": 775
+  },
+  {
+   "month": "2019-09",
+   "rows": 594
+  },
+  {
+   "month": "2019-10",
+   "rows": 748
+  },
+  {
+   "month": "2019-11",
+   "rows": 532
+  },
+  {
+   "month": "2019-12",
+   "rows": 419
+  },
+  {
+   "month": "2020-01",
+   "rows": 622
+  },
+  {
+   "month": "2020-02",
+   "rows": 640
+  },
+  {
+   "month": "2020-03",
+   "rows": 513
+  },
+  {
+   "month": "2020-04",
+   "rows": 274
+  },
+  {
+   "month": "2020-05",
+   "rows": 302
+  },
+  {
+   "month": "2020-06",
+   "rows": 413
+  },
+  {
+   "month": "2020-07",
+   "rows": 350
+  },
+  {
+   "month": "2020-08",
+   "rows": 399
+  },
+  {
+   "month": "2020-09",
+   "rows": 420
+  },
+  {
+   "month": "2020-10",
+   "rows": 346
+  },
+  {
+   "month": "2020-11",
+   "rows": 267
+  },
+  {
+   "month": "2020-12",
+   "rows": 347
+  },
+  {
+   "month": "2021-01",
+   "rows": 268
+  },
+  {
+   "month": "2021-02",
+   "rows": 276
+  },
+  {
+   "month": "2021-03",
+   "rows": 432
+  },
+  {
+   "month": "2021-04",
+   "rows": 399
+  },
+  {
+   "month": "2021-05",
+   "rows": 462
+  },
+  {
+   "month": "2021-06",
+   "rows": 635
+  },
+  {
+   "month": "2021-07",
+   "rows": 594
+  },
+  {
+   "month": "2021-08",
+   "rows": 585
+  },
+  {
+   "month": "2021-09",
+   "rows": 515
+  },
+  {
+   "month": "2021-10",
+   "rows": 488
+  },
+  {
+   "month": "2021-11",
+   "rows": 522
+  },
+  {
+   "month": "2021-12",
+   "rows": 526
+  },
+  {
+   "month": "2022-01",
+   "rows": 445
+  },
+  {
+   "month": "2022-02",
+   "rows": 528
+  },
+  {
+   "month": "2022-03",
+   "rows": 684
+  },
+  {
+   "month": "2022-04",
+   "rows": 737
+  },
+  {
+   "month": "2022-05",
+   "rows": 733
+  },
+  {
+   "month": "2022-06",
+   "rows": 709
+  },
+  {
+   "month": "2022-07",
+   "rows": 745
+  },
+  {
+   "month": "2022-08",
+   "rows": 881
+  },
+  {
+   "month": "2022-09",
+   "rows": 895
+  },
+  {
+   "month": "2022-10",
+   "rows": 765
+  },
+  {
+   "month": "2022-11",
+   "rows": 630
+  },
+  {
+   "month": "2022-12",
+   "rows": 585
+  },
+  {
+   "month": "2023-01",
+   "rows": 661
+  },
+  {
+   "month": "2023-02",
+   "rows": 760
+  },
+  {
+   "month": "2023-03",
+   "rows": 877
+  },
+  {
+   "month": "2023-04",
+   "rows": 922
+  },
+  {
+   "month": "2023-05",
+   "rows": 1043
+  },
+  {
+   "month": "2023-06",
+   "rows": 971
+  },
+  {
+   "month": "2023-07",
+   "rows": 803
+  },
+  {
+   "month": "2023-08",
+   "rows": 939
+  },
+  {
+   "month": "2023-09",
+   "rows": 917
+  },
+  {
+   "month": "2023-10",
+   "rows": 970
+  },
+  {
+   "month": "2023-11",
+   "rows": 852
+  },
+  {
+   "month": "2023-12",
+   "rows": 682
+  },
+  {
+   "month": "2024-01",
+   "rows": 774
+  },
+  {
+   "month": "2024-02",
+   "rows": 966
+  },
+  {
+   "month": "2024-03",
+   "rows": 1218
+  },
+  {
+   "month": "2024-04",
+   "rows": 1092
+  },
+  {
+   "month": "2024-05",
+   "rows": 1118
+  },
+  {
+   "month": "2024-06",
+   "rows": 923
+  },
+  {
+   "month": "2024-07",
+   "rows": 1075
+  },
+  {
+   "month": "2024-08",
+   "rows": 1120
+  },
+  {
+   "month": "2024-09",
+   "rows": 1045
+  },
+  {
+   "month": "2024-10",
+   "rows": 1075
+  },
+  {
+   "month": "2024-11",
+   "rows": 932
+  },
+  {
+   "month": "2024-12",
+   "rows": 697
+  },
+  {
+   "month": "2025-01",
+   "rows": 1012
+  },
+  {
+   "month": "2025-02",
+   "rows": 1104
+  },
+  {
+   "month": "2025-03",
+   "rows": 1065
+  },
+  {
+   "month": "2025-04",
+   "rows": 1185
+  },
+  {
+   "month": "2025-05",
+   "rows": 1227
+  },
+  {
+   "month": "2025-06",
+   "rows": 1172
+  },
+  {
+   "month": "2025-07",
+   "rows": 1170
+  },
+  {
+   "month": "2025-08",
+   "rows": 1108
+  },
+  {
+   "month": "2025-09",
+   "rows": 1215
+  },
+  {
+   "month": "2025-10",
+   "rows": 1041
+  },
+  {
+   "month": "2025-11",
+   "rows": 793
+  },
+  {
+   "month": "2025-12",
+   "rows": 801
+  },
+  {
+   "month": "2026-01",
+   "rows": 927
+  },
+  {
+   "month": "2026-02",
+   "rows": 1303
+  },
+  {
+   "month": "2026-03",
+   "rows": 1151
+  },
+  {
+   "month": "2026-04",
+   "rows": 1070
+  },
+  {
+   "month": "2026-05",
+   "rows": 1001
+  },
+  {
+   "month": "2026-06",
+   "rows": 1136
+  }
+ ],
+ "human_scale": {
+  "transactions_per_day_derived": 24.8,
+  "net_dollars_per_day_derived": 7684.91,
+  "note": "Derived: totals divided by the Transaction_Date span in days."
+ },
+ "vendor_payments_context": {
+  "source": "Machine Readable Nashville Metro Vendor Payments brief, published 2026-12-09 (read in prose only; no numeric join)",
+  "vendor_rows": 1307617,
+  "vendor_distribution_total": 12979556260.11,
+  "vendor_median_line": 200.0,
+  "vendor_mean_line": 9926.11
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "service": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Metro_Credit_Card_Transactions_view/FeatureServer/0",
+ "dataset": "Metro_Credit_Card_Transactions_view, Metropolitan Government of Nashville and Davidson County",
+ "server_count": 99450,
+ "pulled_rows": 99450,
+ "pulled_at": "2026-12-26",
+ "editingInfo_dataLastEditDate_epoch_ms": 1787674835723,
+ "fields": [
+  "OBJECTID",
+  "Fiscal_Year_Ending",
+  "Department___Agency",
+  "Merchant_Name",
+  "Transaction_Date",
+  "Transaction_Amount"
+ ]
+}
